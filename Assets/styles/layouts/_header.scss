@@ -1,0 +1,72 @@
+header{
+    background: url(../img/bg-slider-06.jpg) no-repeat center/cover;
+    height: 100vh;
+    text-align: center;
+    nav{
+        h2{
+            margin: 0 20px;
+        }
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20%;
+        .ul1{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            li{
+                margin: 0 30px;
+                &:hover{
+                    cursor: pointer;
+                    color: goldenrod;
+                }
+            }
+        }
+        .ul2{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            li{
+                margin: 20px;
+                &:hover{
+                    transform: scale(1.40);
+                }
+                a{
+                    color: whitesmoke;
+                    &:hover{
+                    cursor: pointer;
+                    color: goldenrod;
+                }
+                }
+            }
+        }
+
+    }
+    .main-header{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        #title1{
+           color: goldenrod;
+           font-family: "Allura",cursive;
+           font-size: 3rem;
+        }
+        #title2{
+            color: white;
+            font-size: 4rem;
+            font-family: "poppins", sans-serif;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+        }
+        p{
+            color: white;
+            font-size: 1.2rem;
+            margin-top: 10px;
+            font-family: "Roboto",sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+        }
+    }
+}

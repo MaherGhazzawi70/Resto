@@ -1,0 +1,236 @@
+@import url("https://fonts.googleapis.com/css2?family=Allura&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital@1&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  list-style: none;
+  -webkit-transition: 0.5s;
+  transition: 0.5s;
+}
+*::-moz-selection {
+  background: goldenrod;
+  color: white;
+}
+*::selection {
+  background: goldenrod;
+  color: white;
+}
+
+body {
+  background: rgba(0, 0, 0, 0.803);
+  color: whitesmoke;
+  font-family: "Poppins", sans-serif;
+}
+
+h2 {
+  font-family: "Allura", sans-serif;
+  color: goldenrod;
+  font-size: 2rem;
+}
+
+header {
+  background: url(../img/bg-slider-06.jpg) no-repeat center/cover;
+  height: 100vh;
+  text-align: center;
+}
+header nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 20%;
+}
+header nav h2 {
+  margin: 0 20px;
+}
+header nav .ul1 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+header nav .ul1 li {
+  margin: 0 30px;
+}
+header nav .ul1 li:hover {
+  cursor: pointer;
+  color: goldenrod;
+}
+header nav .ul2 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+header nav .ul2 li {
+  margin: 20px;
+}
+header nav .ul2 li:hover {
+  -webkit-transform: scale(1.4);
+          transform: scale(1.4);
+}
+header nav .ul2 li a {
+  color: whitesmoke;
+}
+header nav .ul2 li a:hover {
+  cursor: pointer;
+  color: goldenrod;
+}
+header .main-header {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-align: center;
+}
+header .main-header #title1 {
+  color: goldenrod;
+  font-family: "Allura", cursive;
+  font-size: 3rem;
+}
+header .main-header #title2 {
+  color: white;
+  font-size: 4rem;
+  font-family: "poppins", sans-serif;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+header .main-header p {
+  color: white;
+  font-size: 1.2rem;
+  margin-top: 10px;
+  font-family: "Roboto", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+}
+
+.section2 {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  height: 450px;
+  background: rgba(245, 245, 245, 0.703);
+}
+.section2 .left-part {
+  margin: 10px;
+  border: 2px dashed gold;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  text-align: center;
+  color: black;
+}
+.section2 .left-part img {
+  border-radius: 50%;
+  margin: 25px;
+}
+.section2 .right-part {
+  background: url(../img/store-01.jpg) center/cover;
+}
+
+.section3 {
+  margin-top: 50px;
+  text-align: center;
+  color: black;
+}
+.section3 nav ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 80px;
+}
+.section3 nav ul li {
+  margin: 0 30px;
+  text-transform: capitalize;
+  padding-bottom: 10px;
+  border-bottom: 1px solid whitesmoke;
+}
+.section3 img {
+  margin: 30px 0;
+}
+.section3 .menu-container {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  width: 75%;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  height: 750px;
+  background: rgba(245, 245, 245, 0.812);
+  margin: 0 auto;
+  gap: 5px;
+  border-top: 5px solid goldenrod;
+}
+.section3 .menu-container .single-part {
+  display: grid;
+  grid-template-columns: 25% 50% 25%;
+  margin-top: 50px;
+  border-bottom: 1px dashed goldenrod;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.section3 .menu-container .single-part .price {
+  color: rgb(115, 115, 2);
+  font-family: "poppins";
+  font-weight: 900;
+}
+.section3 .menu-container .single-part .single-part2 h3 {
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+.section3 .menu-container .single-part .single-part2 p {
+  font-weight: 100;
+}
+.section3 .menu-container .single-part img {
+  margin: 10px;
+  border-radius: 50%;
+}/*# sourceMappingURL=index.css.map */

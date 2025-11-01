@@ -1,0 +1,83 @@
+.section2{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    height: 450px;
+    background: rgba(245, 245, 245, 0.703);
+    .left-part{
+        margin: 10px;
+        border: 2px dashed gold;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        color: black;
+        img{
+            border-radius: 50%;
+            margin: 25px;
+        }
+    }
+    .right-part{
+        background: url(../img/store-01.jpg) center/cover;
+    }
+}
+.section3{
+    margin-top: 50px;
+    text-align: center;
+    color: black;
+    nav{
+        ul{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 80px;
+            li{
+                margin: 0 30px;
+                text-transform: capitalize;
+                padding-bottom: 10px;
+                border-bottom: 1px solid whitesmoke;
+            }
+        }
+    }
+    img{
+        margin: 30px 0;
+    }
+    .menu-container{
+        display: grid;
+        grid-template-columns: 50% 50%;
+        width: 75%;
+        justify-content: center;
+        align-items: center;
+        height: 750px;
+        background: rgba(245, 245, 245, 0.812);
+        margin: 0 auto;
+        gap: 5px;
+        border-top: 5px solid goldenrod;
+        .single-part{
+            display: grid;
+            grid-template-columns: 25% 50% 25%;
+            margin-top: 50px;
+            border-bottom: 1px dashed goldenrod;
+            justify-content: center;
+            align-items: center;
+            .price{
+                color: rgb(115, 115, 2);
+                font-family: "poppins";
+                font-weight: 900;
+            }
+            .single-part2{
+                h3{
+                    font-size: 1rem;
+                    text-transform: uppercase;
+                }
+                p{
+                    font-weight: 100;
+                }
+            }
+            img{
+                margin: 10px;
+                border-radius: 50%;
+            }
+        }
+    }
+}
